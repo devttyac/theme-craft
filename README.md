@@ -4,30 +4,30 @@
 ![License MIT](https://img.shields.io/badge/license-MIT-E2A24B?style=flat-square)
 ![Zero Runtime Deps](https://img.shields.io/badge/deps-stdlib%20only-8DB573?style=flat-square)
 
-Define one dark and light palette in `palette.json` and let `theme-craft` generate, WCAG-validate, preview, install, tune, and safely revert matched themes across 20 terminals, editors, desktop apps, AI CLIs, and save-only device wallpapers with zero runtime dependencies.
+Give your whole computer one cohesive Dark and Light look from a single color theme. Instead of editing 20 apps one by one, `theme-craft` styles your terminal, code editor, notes app, and AI tools — and saves matching desktop and phone wallpapers ready to set.
 
-![theme-craft multi-app showcase displaying the Dune Arrakis theme across Kitty terminal, Fastfetch, VS Code, dark/light desktop cards, and save-only device wallpapers](assets/showcase-hero.png)
+![theme-craft showcase of the Dune Arrakis theme across Kitty terminal, Fastfetch, VS Code, Dark and Light desktop cards, and matching wallpapers](assets/showcase-hero.png)
 
-*Showcase previews above and below illustrate a custom **Dune Arrakis** theme pack (`15.48:1 AAA` dark / `16.15:1 AAA` light primary text contrast; passes default AA). The repository ships [`examples/midnight-slate/palette.json`](examples/midnight-slate/palette.json) as a ready-to-run zero-asset starter.*
+*Previews above and below show **Dune Arrakis**, a custom example look. The repository ships a clean starter theme called [midnight-slate](examples/midnight-slate/palette.json) you can try right away.*
 
 ## In Action
 
 | Kitty Terminal + Fastfetch | VS Code Color Theme |
 | --- | --- |
-| ![Kitty terminal tinted with Dune Arrakis wallpaper, Fastfetch emblem, ANSI swatch grid, and theme-craft commands](assets/app-terminal-fastfetch.png) | ![VS Code running the Dune Arrakis dark theme with syntax highlighting and WCAG AAA validation output](assets/app-editor-vscode.png) |
+| ![Kitty terminal styled with the Dune Arrakis look, Fastfetch emblem, color swatches, and sample commands](assets/app-terminal-fastfetch.png) | ![VS Code running the Dune Arrakis Dark look with readable code highlighting and contrast check results](assets/app-editor-vscode.png) |
 
-![Side-by-side Dune Arrakis Dark Mode and Light Mode comparison with hex swatches and save-only desktop and phone wallpaper previews](assets/app-desktop-light-dark.png)
+![Side-by-side Dune Arrakis Dark and Light comparison with color swatches and matching desktop and phone wallpaper previews](assets/app-desktop-light-dark.png)
 
 ## Why `theme-craft`?
 
-- **Consistent color everywhere:** Stop manually porting hex codes across incompatible `.conf`, `.jsonc`, `.tmTheme`, XML, plist, TOML, and CSS files.
-- **Auto-discovers your setup:** `theme-craft discover` detects which of the 20 supported apps are installed on macOS, Linux, or Windows and skips unsupported OS targets cleanly.
-- **Safe by default:** Every mutating command defaults to `--dry-run`, enforces `--apply --confirm`, validates artifacts against strict allowlists before touching live configs, and saves exclusive timestamped backups for 1-command rollback.
-- **Zero dependencies:** Pure Python 3.11+ standard library. Works standalone offline with no network calls or credentials.
-- **Optional artwork QA (not bundled):** Want closed-loop perception auditing and anti-reuse checks for custom or AI-generated wallpapers and Fastfetch emblems? Install [`visual-craft`](https://github.com/devttyac/visual-craft) separately and follow [`docs/visual-craft-integration.md`](docs/visual-craft-integration.md).
+- **One matching look everywhere:** Your terminal, editor, notes, AI tools, and wallpapers share the same Dark and Light colors with no clashing windows.
+- **Finds your apps automatically:** Detects what is installed on Mac, Linux, or Windows and skips everything else — no hunting for hidden settings folders.
+- **Easy on your eyes:** Checks text-versus-background readability before installing so you never get stuck with dim or unreadable text.
+- **Risk-free to try, instant undo:** Previews every change first, leaves your personal app preferences untouched, and rolls back to your previous look in one step.
+- **Private, offline, and wallpaper-ready:** Runs locally with nothing extra to install, no accounts, and no cloud calls. Optionally pair with [`visual-craft`](https://github.com/devttyac/visual-craft) (separate install, not bundled — see [`docs/visual-craft-integration.md`](docs/visual-craft-integration.md)) for custom or AI-generated wallpapers and terminal art.
 
 > [!IMPORTANT]
-> `device-wallpapers` (`desktop_home`, `desktop_lock`, `phone_home`, `phone_lock`) is strictly **save-only**. Verified images are placed in `Downloads/Wallpaper/<slug>/` and are never applied automatically to your OS or phone.
+> Wallpaper images for your desktop and phone home/lock screens are **save-only**. `theme-craft` places them in `Downloads/Wallpaper/<theme>/` and never changes your OS or phone background automatically.
 
 ## Quick Start
 
