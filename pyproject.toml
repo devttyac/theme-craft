@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theme-craft"
+version = "1.0.0"
+description = "Cross-platform, zero-dependency CLI to generate, validate, install, tune, and revert matched themes across 20 terminals, editors, desktop apps, CLIs, and device wallpapers from one canonical palette.json."
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Aaron Chan"}]
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Desktop Environment",
+    "Topic :: Terminals",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/devttyac/theme-craft"
+Repository = "https://github.com/devttyac/theme-craft"
+Issues = "https://github.com/devttyac/theme-craft/issues"
+VisualCraft = "https://github.com/devttyac/visual-craft"
+
+[project.scripts]
+theme-craft = "theme_craft.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
